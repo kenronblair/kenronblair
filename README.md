@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Kenron 👋
 
-<!--
-**kenronblair/kenronblair** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CCNA-certified network engineer focused on network operations, security and automation.**
+B.S. Computer Science & Cybersecurity, Hofstra University · Queens, NY · Open to relocation
 
-Here are some ideas to get you started:
+## 🔧 Featured Work
+- **[Network Engineering Portfolio](https://github.com/kenronblair/network-engineering-portfolio)**: hands-on Cisco labs covering subnetting, VLANs, inter-VLAN routing, OSPF and Spanning Tree, each with topology diagrams, configs, verification and real troubleshooting write-ups
+- More coming: a NOC troubleshooting casebook, a network monitoring stack, and Python/Ansible network automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📜 Certifications
+Cisco CCNA · CompTIA Security+ · CompTIA Network+
+
+## 🛠️ Tools
+Cisco IOS · Packet Tracer · Wireshark · Git · Linux · Python (learning)
+
+## 📫 Connect
+[LinkedIn](https://linkedin.com/in/kenron-blair-b919591b3) · kblair1111@gmail.com
