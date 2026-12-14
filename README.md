@@ -19,7 +19,7 @@ I'm a CCNA-certified network engineer based in Queens, NY. I build Cisco lab net
 I'm building [KenronTech Corp](https://github.com/kenronblair/network-engineering-portfolio/tree/main/kenrontech-corp/), a simulated enterprise network in Cisco Modeling Labs. The design is complete and the core build is underway. I'm also learning Python network automation with Netmiko and Ansible.
 
 **Tools** · Cisco IOS, Packet Tracer, Wireshark, Linux, Git  
-**Certifications** · Cisco CCNA, CompTIA Security+, CompTIA Network+  
+**Certifications** · [Cisco CCNA](https://www.credly.com/badges/e18f4d80-1972-4159-b8fa-623b25a08762), [CompTIA Security+](https://www.credly.com/badges/281b98b9-86cf-44bd-8f19-85575d82c9e9), [CompTIA Network+](https://www.credly.com/badges/5ac81dd3-da33-4bed-a996-31e0608528a2)  
 **Education** · B.S. Computer Science & Cybersecurity, Hofstra University
 
 [LinkedIn](https://linkedin.com/in/kenron-blair-b919591b3) · [Email](mailto:kblair1111@gmail.com)
