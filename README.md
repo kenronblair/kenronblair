@@ -1,17 +1,25 @@
-# Hi, I'm Kenron 👋
+# Kenron Blair · Network Engineering
 
-**CCNA-certified network engineer focused on network operations, security and automation.**
-B.S. Computer Science & Cybersecurity, Hofstra University · Queens, NY · Open to relocation
+I'm a CCNA-certified network engineer based in Queens, NY. I build Cisco lab networks and test how they recover when links and gateways fail. My write-ups show what I observed, how I isolated the cause and how I verified the fix.
 
-## 🔧 Featured Work
-- **[Network Engineering Portfolio](https://github.com/kenronblair/network-engineering-portfolio)**: hands-on Cisco labs covering subnetting, VLANs, inter-VLAN routing, OSPF and Spanning Tree, each with topology diagrams, configs, verification and real troubleshooting write-ups
-- More coming: a NOC troubleshooting casebook, a network monitoring stack, and Python/Ansible network automation
+**Seeking NOC, network support and junior network engineering roles · Open to relocation**
 
-## 📜 Certifications
-Cisco CCNA · CompTIA Security+ · CompTIA Network+
+## Featured work
 
-## 🛠️ Tools
-Cisco IOS · Packet Tracer · Wireshark · Git · Linux · Python (learning)
+| Project | What I tested |
+| --- | --- |
+| [EtherChannel and HSRP](https://github.com/kenronblair/network-engineering-portfolio/tree/main/tier-02-routing-redundancy/06-etherchannel-hsrp/) | Tested five failure scenarios. When Sales lost internet access but IT stayed online, I traced the outage to an active gateway that had lost its upstream route. |
+| [OSPF routing](https://github.com/kenronblair/network-engineering-portfolio/tree/main/tier-02-routing-redundancy/04-ospf-multirouter/) | Verified two equal-cost paths across a four-router ring, then tested how routing changed when a link failed and recovered. |
+| [Inter-VLAN routing](https://github.com/kenronblair/network-engineering-portfolio/tree/main/tier-01-foundation/03-intervlan-routing/) | Traced a connectivity problem to a mismatch between VLAN membership and IP subnet assignment. |
 
-## 📫 Connect
-[LinkedIn](https://linkedin.com/in/kenron-blair-b919591b3) · kblair1111@gmail.com
+[Explore all six labs](https://github.com/kenronblair/network-engineering-portfolio) · [Read the Sales outage report](https://github.com/kenronblair/network-engineering-portfolio/blob/main/tier-02-routing-redundancy/06-etherchannel-hsrp/incident-report-uplink-blackhole.md)
+
+## Current work
+
+I'm building [KenronTech Corp](https://github.com/kenronblair/network-engineering-portfolio/tree/main/kenrontech-corp/), a simulated enterprise network in Cisco Modeling Labs. The design is complete and the core build is underway. I'm also learning Python network automation with Netmiko and Ansible.
+
+**Tools** · Cisco IOS, Packet Tracer, Wireshark, Linux, Git  
+**Certifications** · Cisco CCNA, CompTIA Security+, CompTIA Network+  
+**Education** · B.S. Computer Science & Cybersecurity, Hofstra University
+
+[LinkedIn](https://linkedin.com/in/kenron-blair-b919591b3) · [Email](mailto:kblair1111@gmail.com)
