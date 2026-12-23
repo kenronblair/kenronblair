@@ -16,9 +16,9 @@ I'm a CCNA-certified Computer Science and Cybersecurity graduate in Queens, NY. 
 
 ## Current work
 
-I completed [Project 07](https://github.com/kenronblair/network-engineering-portfolio/tree/main/kenrontech-corp/07-core-network-build) and verified the exported lab after a fresh import. Next I'll test guest isolation on VLAN 70 and write Python checks for the device inventory.
+I completed [Project 07](https://github.com/kenronblair/network-engineering-portfolio/tree/main/kenrontech-corp/07-core-network-build) and verified the exported lab after a fresh import. I built [netops-toolkit](https://github.com/kenronblair/netops-toolkit) to check JSON and YAML switch inventories. It flags invalid records separately from VLAN, SSH and Telnet policy violations. Guest isolation on VLAN 70 is next.
 
-**Tools** · Cisco IOS, CML, Packet Tracer, Wireshark, Linux, Git  
+**Tools** · Cisco IOS, CML, Packet Tracer, Wireshark, Linux, Python, Git  
 **Certifications** · [Cisco CCNA](https://www.credly.com/badges/e18f4d80-1972-4159-b8fa-623b25a08762), [CompTIA Security+](https://www.credly.com/badges/281b98b9-86cf-44bd-8f19-85575d82c9e9), [CompTIA Network+](https://www.credly.com/badges/5ac81dd3-da33-4bed-a996-31e0608528a2)  
 **Education** · B.S. Computer Science & Cybersecurity, Hofstra University
 
