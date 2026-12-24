@@ -9,7 +9,7 @@ I'm a CCNA-certified Computer Science and Cybersecurity graduate in Queens, NY. 
 | Project | What I tested |
 | --- | --- |
 | [KenronTech core network](https://github.com/kenronblair/network-engineering-portfolio/tree/main/kenrontech-corp/07-core-network-build) | I ran seven failover tests in an 11-node Cisco Modeling Labs environment. A silent EtherChannel member failure cost 82 of 173 pings. Shutting down a whole core switch cost 11. |
-| [NetOps Toolkit](https://github.com/kenronblair/netops-toolkit) | The Python CLI separates invalid inventory records from VLAN, SSH and Telnet policy violations. Its 49 pytest cases include 10 CLI tests for logging, reports, exit codes and error handling. |
+| [NetOps Toolkit](https://github.com/kenronblair/netops-toolkit) | The Python CLI separates invalid inventory records from VLAN, SSH and Telnet policy violations. 39 pytest cases cover file loading, validation and compliance checks. |
 | [EtherChannel and HSRP](https://github.com/kenronblair/network-engineering-portfolio/tree/main/tier-02-routing-redundancy/06-etherchannel-hsrp/) | Tested five failure scenarios. When Sales lost internet access but IT stayed online, I traced the outage to an active gateway that had lost its upstream route. |
 | [OSPF routing](https://github.com/kenronblair/network-engineering-portfolio/tree/main/tier-02-routing-redundancy/04-ospf-multirouter/) | Verified two equal-cost paths across a four-router ring, then tested how routing changed when a link failed and recovered. |
 
